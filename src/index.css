@@ -1,0 +1,7 @@
+@import 'tailwindcss';
+@theme { --color-bg: #101418; --color-panel: #1b2229; --color-line: #5d6b78; --color-go: #ffc940; }
+body { @apply bg-bg text-slate-100; color-scheme: dark; }
+@utility btn { @apply min-h-11 min-w-11 touch-manipulation select-none rounded-lg border border-line font-semibold focus-visible:outline-2 focus-visible:outline-white; }
+@utility field { @apply min-h-11 rounded-lg border border-line bg-panel aria-invalid:border-red-400; }
+@utility card { @apply my-3 rounded-xl bg-panel p-3; }
+@utility muted { @apply text-sm text-slate-300; }
